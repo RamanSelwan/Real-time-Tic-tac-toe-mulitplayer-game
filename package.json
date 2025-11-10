@@ -1,0 +1,22 @@
+{
+  "name": "tic-tac-toe-ws",
+  "version": "1.0.0",
+  "description": "Real-time multiplayer Tic-Tac-Toe using Node.js and WebSocket (ws)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "simulate": "node src/simulate.js"
+  },
+  "keywords": ["websocket", "tic-tac-toe", "realtime", "node", "ws"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "uuid": "^9.0.1",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

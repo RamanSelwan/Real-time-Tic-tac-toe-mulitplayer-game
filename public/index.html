@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tic-Tac-Toe WS</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Real-time Tic-Tac-Toe</h1>
+
+    <section id="join">
+      <input id="name" placeholder="Your name" maxlength="24" />
+      <input id="room" placeholder="Room ID (e.g., room1)" maxlength="24" />
+      <button id="joinBtn">Join Room</button>
+      <div class="hint">Share the same Room ID with a friend to play together.</div>
+    </section>
+
+    <section id="game" class="hidden">
+      <div class="status">
+        <span id="me"></span>
+        <span id="vs"></span>
+        <span id="state"></span>
+      </div>
+      <div id="board" class="board"></div>
+      <div class="controls">
+        <button id="restartBtn">Restart</button>
+        <button id="leaveBtn">Leave</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="/client.js"></script>
+</body>
+</html>

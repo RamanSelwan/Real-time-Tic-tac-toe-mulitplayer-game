@@ -1,0 +1,23 @@
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs & diagnostics
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+
+# Build / coverage outputs (if added later)
+dist/
+build/
+coverage/
+
+# Optional: VS Code settings (keep if you want to share workspace)
+.vscode/
